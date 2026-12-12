@@ -1,0 +1,5 @@
+{
+  "name": "Academic OS",
+  "description": "Interface académica de consulta em modo de leitura ligada à Local Bridge do Academic OS (Dashboard, Cadeiras, Avaliações, Sessões de estudo, Próximas ações e Dúvidas).",
+  "requestFramePermissions": []
+}

@@ -1,0 +1,28 @@
+{
+  "name": "@academic-os/local-bridge",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "@academic-os/source": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "start": "node dist/cli.js",
+    "demo": "node demo/synthetic-demo.mjs"
+  },
+  "dependencies": {
+    "@academic-os/contracts": "workspace:*",
+    "@academic-os/domain": "workspace:*",
+    "ws": "^8.18.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/ws": "^8.18.1"
+  }
+}

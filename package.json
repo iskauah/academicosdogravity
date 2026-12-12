@@ -1,0 +1,41 @@
+{
+  "name": "academic-os",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Academic OS — aplicação híbrida Local-First, Modular e Event-Driven integrada com Obsidian",
+  "type": "module",
+  "engines": {
+    "node": ">=26.0.0",
+    "pnpm": ">=12.0.0"
+  },
+  "scripts": {
+    "dev": "tsx --conditions=@academic-os/source server.ts",
+    "start": "tsx --conditions=@academic-os/source server.ts",
+    "build": "vite build",
+    "lint": "tsc -p tsconfig.app.json --noEmit",
+    "typecheck": "pnpm -r typecheck",
+    "test": "vitest run",
+    "build:packages": "pnpm -r build"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.4"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/express": "^5.0.6",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/ws": "^8.18.2",
+    "@vitejs/plugin-react": "^6.3.1",
+    "express": "^5.3.0",
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "vite": "^8.4.2",
+    "ws": "^8.23.2"
+  }
+}

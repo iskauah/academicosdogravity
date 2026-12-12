@@ -1,0 +1,9 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "customConditions": ["@academic-os/source"],
+    "types": ["node"],
+    "noEmit": true
+  },
+  "include": ["src", "tests"]
+}

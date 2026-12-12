@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compilerOptions": {
+    "lib": ["ES2023", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    "customConditions": ["@academic-os/source"],
+    "types": ["node"],
+    "noEmit": true,
+    "paths": {
+      "@academic-os/contracts": ["./packages/contracts/src/index.ts"],
+      "@academic-os/domain": ["./packages/domain/src/index.ts"],
+      "@academic-os/local-bridge": ["./packages/local-bridge/src/index.ts"]
+    }
+  },
+  "include": ["src", "server.ts", "vite.config.ts"]
+}

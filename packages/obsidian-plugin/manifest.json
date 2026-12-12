@@ -1,0 +1,9 @@
+{
+  "id": "academic-os-bridge",
+  "name": "Academic OS Bridge",
+  "version": "0.0.1",
+  "minAppVersion": "1.8.0",
+  "description": "Local-First WebSocket bridge client between Obsidian and Academic OS.",
+  "author": "Academic OS",
+  "isDesktopOnly": true
+}

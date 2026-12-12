@@ -1,0 +1,52 @@
+# Dependencies & package manager
+node_modules/
+.pnpm-store/
+.npm/
+
+# Build & TypeScript outputs
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Test & coverage outputs
+coverage/
+.vitest/
+
+# Obsidian runtime, local plugin installs & workspace state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.trash/
+fixtures/test-vault/.obsidian/plugins/
+packages/obsidian-plugin/main.js
+packages/obsidian-plugin/main.js.map
+packages/obsidian-plugin/data.json
+
+# Prevent accidental commit of real PDFs or large binary documents in fixtures
+fixtures/**/*.pdf
+
+# Environment variables, tokens & secrets
+.env
+.env.*
+!.env.example
+.bridge-token
+*.pem
+*.key
+*.secret
+
+# Logs & temporary files
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
